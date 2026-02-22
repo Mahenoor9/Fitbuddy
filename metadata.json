@@ -1,0 +1,5 @@
+{
+  "name": "FitSmart AI",
+  "description": "Personal Fitness Plan Generator using Gemini",
+  "requestFramePermissions": []
+}
